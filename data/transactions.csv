@@ -1,0 +1,11 @@
+txn_id,amount,status,payment_method,failure_reason,customer_type,city,hour
+TXN001,499,success,UPI,,Startup,Bangalore,10
+TXN002,1299,failed,Card,Insufficient Funds,SMB,Delhi,21
+TXN003,299,success,UPI,,Individual,Mumbai,14
+TXN004,799,failed,NetBanking,Timeout,Startup,Hyderabad,22
+TXN005,1599,success,Card,,Enterprise,Bangalore,16
+TXN006,249,failed,UPI,Network Error,Individual,Jaipur,20
+TXN007,999,success,UPI,,SMB,Pune,11
+TXN008,1999,success,Card,,Enterprise,Chennai,15
+TXN009,399,failed,UPI,Bank Server Down,Startup,Kochi,23
+TXN010,699,success,NetBanking,,SMB,Ahmedabad,9

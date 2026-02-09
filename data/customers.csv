@@ -1,0 +1,8 @@
+customer_id,customer_type,industry,company_size,city
+C001,Startup,EdTech,15,Bangalore
+C002,SMB,Ecommerce,45,Delhi
+C003,Enterprise,Fintech,500,Mumbai
+C004,Startup,HealthTech,20,Hyderabad
+C005,SMB,Logistics,70,Pune
+C006,Individual,Personal,1,Jaipur
+C007,Enterprise,SaaS,350,Chennai

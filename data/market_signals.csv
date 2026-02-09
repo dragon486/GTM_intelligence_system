@@ -1,0 +1,7 @@
+signal_id,company,signal_type,description,impact
+S001,Razorpay,Funding,Series F funding of $300M,High
+S002,PhonePe,Product Launch,Launched new merchant analytics dashboard,Medium
+S003,Paytm,Policy,Reduced MDR fees for SMB merchants,High
+S004,Razorpay,Expansion,Expanded UPI services in Tier-2 cities,High
+S005,Stripe,Partnership,Partnered with Shopify India,Medium
+S006,Razorpay,Feature Update,AI fraud detection rollout,High
